@@ -53,3 +53,60 @@ Learned how to create databases and tables, establish relationships between tabl
 ## Execution Evidence
 
 The SQL statements were executed using MySQL Workbench connected to a local MySQL Server.
+
+
+## Session 1 - Follow-up Exercise
+
+**Date:** 04-12-2026
+
+**File:** Session1_Followup_26PMC139.sql
+
+### Objective
+
+To understand data manipulation, table modification
+and data retrieval using MySQL.
+
+### Practical Activities
+
+- Part A: Inserting departments, students and courses.
+- Part B: Updating and deleting records.
+- Part C: Altering table structures.
+- Part D: Querying data using SQL commands.
+
+### Concepts Learned
+
+- INSERT INTO
+- UPDATE
+- DELETE
+- ALTER TABLE
+- ADD COLUMN
+- MODIFY COLUMN
+- DROP COLUMN
+- WHERE and AND
+- LIKE
+- ORDER BY
+- COUNT and AVG
+- GROUP BY
+- INNER JOIN
+
+### Errors Encountered and Corrected
+
+**Error:** MySQL Error 1062 - Duplicate entry 'Science'.
+
+**Reason:** The Science department already existed
+in the department table.
+
+**Solution:** Verified existing records using SELECT
+and avoided executing the same INSERT statement again.
+
+### Learning Outcome
+
+Learned how to insert, update and delete records,
+modify table structures and retrieve information
+from multiple tables using SQL queries.
+
+### Submission Status
+
+- All 13 exercise solutions written.
+- SQL script saved in the Day01 folder.
+- SQL file committed and pushed to GitHub.
