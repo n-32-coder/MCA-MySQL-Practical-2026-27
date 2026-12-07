@@ -226,3 +226,96 @@ of database records, table structures and query results.
 #### Exercise 13 - INNER JOIN
 
 ![INNER JOIN](./screenshots/D13_inner_join.png)
+
+
+---
+
+## Session 1 - Scenario-Based Exercise
+
+### CityCare Hospital Database
+
+**Date:** 07-12-2026
+
+**SQL File:** [Session1_Scenario_26PMC139.sql](./Session1_Scenario_26PMC139.sql)
+
+### Objective
+
+To design and implement a relational database for CityCare Hospital using appropriate data types, relationships and constraints.
+
+### Problem Statement
+
+CityCare Hospital currently uses paper files and spreadsheets to maintain hospital records. This causes difficulties in record management and appointment scheduling. The proposed database manages departments, doctors, patients and appointments in an organized manner.
+
+### Practical Activities
+
+1. Created the citycare_db database.
+2. Identified four main entities.
+3. Designed tables using appropriate data types.
+4. Implemented primary keys and foreign keys.
+5. Applied suitable constraints.
+6. Verified table structures using SHOW TABLES and DESCRIBE.
+7. Inserted two sample records into each table.
+8. Prepared queries to test database constraints.
+
+### Tables Created
+
+| Table | Purpose |
+|---|---|
+| department | Stores department names and floor numbers |
+| doctor | Stores doctor details and department information |
+| patient | Stores patient details and blood groups |
+| appointment | Stores appointment date, time and status |
+
+### Relationships
+
+| Relationship | Cardinality |
+|---|---|
+| Department - Doctor | One-to-Many |
+| Doctor - Appointment | One-to-Many |
+| Patient - Appointment | One-to-Many |
+
+### Constraints Implemented
+
+| Constraint | Purpose |
+|---|---|
+| PRIMARY KEY | Uniquely identifies each record |
+| AUTO_INCREMENT | Automatically generates IDs |
+| NOT NULL | Prevents NULL values in mandatory fields |
+| UNIQUE | Prevents duplicate values |
+| FOREIGN KEY | Maintains relationships between tables |
+| CHECK | Restricts blood groups and appointment status |
+| DEFAULT | Sets appointment status to Scheduled |
+
+### Constraint Testing
+
+| Experiment | Constraint | Expected Error Code | Reason |
+|---|---|---|---|
+| Invalid department ID | FOREIGN KEY | 1452 | Department does not exist |
+| Invalid blood group | CHECK | 3819 | Blood group C+ is not allowed |
+| Duplicate phone number | UNIQUE | 1062 | Phone number already exists |
+| NULL doctor name | NOT NULL | 1048 | Doctor name cannot be NULL |
+
+### Concepts Learned
+
+- Database design from a real-world scenario
+- Entity identification
+- Selection of appropriate data types
+- One-to-many relationships
+- Referential integrity
+- Data integrity
+- Constraint implementation and testing
+- Default values
+
+### Learning Outcome
+
+Understood how to convert a real-world hospital scenario into a relational database and use appropriate constraints to maintain data accuracy and consistency.
+
+### Execution Evidence
+
+#### 1. Database Creation
+
+![Database Creation](./screenshots/S1_database_creation.png)
+
+#### 2. Department Table
+
+![Department Table](./screenshots/S2_department_table.png)
