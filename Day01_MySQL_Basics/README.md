@@ -74,7 +74,8 @@ The SQL statements were executed using MySQL Workbench connected to a local MySQ
 ![Course Table](screenshots/04_course_table.png)
 
 ### 5. Constraint Testing
-![Constraint Testing](screenshots/05_constraint_testing1.png)(screenshots/05_constraint_testing2.png)
+![Constraint Testing 1](screenshots/05_constraint_testing1.png)
+![Constraint Testing 2](screenshots/05_constraint_testing2.png)
 
 ### 6. Library Assignment
 ![Library Assignment](screenshots/06_library_assignment.png)
