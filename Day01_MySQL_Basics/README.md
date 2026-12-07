@@ -144,3 +144,85 @@ from multiple tables using SQL queries.
 - All 13 exercise solutions written.
 - SQL script saved in the Day01 folder.
 - SQL file committed and pushed to GitHub.
+
+
+## Execution Evidence - Session 1 Follow-up
+
+The following screenshots show the verification
+of database records, table structures and query results.
+
+### Part A - Populating the Database
+
+#### A1. Insert Additional Departments
+
+![Departments](./screenshots/A1_insert_departments.png)
+
+#### A2. Insert Additional Students
+
+![Students](./screenshots/A2_insert_students.png)
+
+#### A3. Insert Courses
+
+![Courses](./screenshots/A3_insert_courses.png)
+
+### Part B - Modifying Data
+
+#### Exercise 1 - Update a Single Record
+
+![Update Student](./screenshots/B1_update_student.png)
+
+#### Exercise 2 - Increase Course Fees by 10%
+
+![Update Fees](./screenshots/B2_update_fees.png)
+
+#### Exercise 3 - Delete a Student Record
+
+![Delete Student](./screenshots/B3_delete_student.png)
+
+#### Exercise 4 - Foreign Key Verification
+
+![Foreign Key](./screenshots/B4_foreign_key.png)
+
+### Part C - Altering Table Structure
+
+#### Exercise 5 - Add a New Column
+
+![Add Column](./screenshots/C5_add_column.png)
+
+#### Exercise 6 - Modify a Column
+
+![Modify Column](./screenshots/C6_modify_column.png)
+
+#### Exercise 7 - Drop a Column
+
+![Drop Column](./screenshots/C7_drop_column.png)
+
+### Part D - Querying Data
+
+#### Exercise 8 - Filtering Using AND
+
+![AND](./screenshots/D8_and.png)
+
+#### Exercise 9 - Pattern Matching Using LIKE
+
+![LIKE](./screenshots/D9_like.png)
+
+#### Exercise 10 - Sorting Using ORDER BY
+
+![ORDER BY](./screenshots/D10_order_by.png)
+
+#### Exercise 11(a) - COUNT
+
+![COUNT](./screenshots/D11a_count.png)
+
+#### Exercise 11(b) - AVG
+
+![AVG](./screenshots/D11b_avg.png)
+
+#### Exercise 12 - GROUP BY
+
+![GROUP BY](./screenshots/D12_group_by.png)
+
+#### Exercise 13 - INNER JOIN
+
+![INNER JOIN](./screenshots/D13_inner_join.png)
