@@ -54,11 +54,6 @@ Learned how to create databases and tables, establish relationships between tabl
 
 The SQL statements were executed using MySQL Workbench connected to a local MySQL Server.
 
-
-## Session 1 - Follow-up Exercise
-
-**Date:** 04-12-2026
-
 ## Execution Evidence - Day 01
 
 ### 1. Database Creation
@@ -96,6 +91,9 @@ The SQL statements were executed using MySQL Workbench connected to a local MySQ
 ![Member Table](./screenshots/08_member_table.png)
  
 **File:** Session1_Followup_26PMC139.sql
+
+## Session 1 - Follow-up Exercise
+**Date:** 04-12-2026
 
 ### Objective
 
