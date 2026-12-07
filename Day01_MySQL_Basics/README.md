@@ -58,6 +58,32 @@ The SQL statements were executed using MySQL Workbench connected to a local MySQ
 ## Session 1 - Follow-up Exercise
 
 **Date:** 04-12-2026
+ 
+## Execution Evidence - Day 01
+
+### 1. Database Creation
+![Database Creation](screenshots/01_database_creation.png)
+
+### 2. Department Table
+![Department Table](screenshots/02_department_table.png)
+
+### 3. Student Table
+![Student Table](screenshots/03_student_table.png)
+
+### 4. Course Table
+![Course Table](screenshots/04_course_table.png)
+
+### 5. Constraint Testing
+![Constraint Testing](screenshots/05_constraint_testing1.png)(screenshots/05_constraint_testing2.png)
+
+### 6. Library Assignment
+![Library Assignment](screenshots/06_library_assignment.png)
+
+### 7. Book Table
+![Book Table](screenshots/07_book_table.png)
+
+### 8. Member Table
+![Member Table](screenshots/08_member_table.png)
 
 **File:** Session1_Followup_26PMC139.sql
 
