@@ -4,13 +4,13 @@ book and member tables using constraints.
 Session: Day 01 - Individual Assignment
 */
 
--- Create database
+-- Create database--
 CREATE DATABASE IF NOT EXISTS library_db;
 
--- Select database
+-- Select database--
 USE library_db;
 
--- Create book table
+-- Create book table--
 CREATE TABLE book
 (
     book_id INT PRIMARY KEY AUTO_INCREMENT,
@@ -20,7 +20,7 @@ CREATE TABLE book
     publication_year INT NOT NULL CHECK (publication_year >= 1900)
 );
 
--- Create member table
+-- Create member table--
 CREATE TABLE member
 (
     member_id INT PRIMARY KEY AUTO_INCREMENT,
@@ -30,7 +30,7 @@ CREATE TABLE member
     age INT NOT NULL CHECK (age >= 18)
 );
 
--- Display tables
+-- Display tables--
 SHOW TABLES;
 
 -- Verify table structures
