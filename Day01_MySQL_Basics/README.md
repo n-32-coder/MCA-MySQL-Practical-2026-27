@@ -1,3 +1,20 @@
+
+## Practical Exercises
+
+| File | Description |
+|---|---|
+| `01_database_creation.sql` | Creates and selects the `college_db` database. |
+| `02_department_table.sql` | Creates the `department` table. |
+| `03_student_table.sql` | Creates the `student` table with a foreign key referencing the department table. |
+| `04_course_table.sql` | Creates the `course` table with appropriate validation constraints. |
+| `05_constraint_testing.sql` | Inserts sample records and tests different database constraints. |
+| `06_truncate_table_11-12-2026.sql` | Demonstrates TRUNCATE TABLE operations and tests foreign key restrictions. |
+| `07_drop_table_11-12-2026.sql` | Demonstrates DROP TABLE and DROP TABLE IF EXISTS operations. |
+| `Session1_Followup_26PMC139.sql` | Covers data population, modification, table alteration and querying. |
+| `Session1_MySQL_139.sql` | Individual library assignment: creates the `library_db` database with book and member tables. |
+| `Session1_Scenario_26PMC139.sql` | Scenario-based assignment: designs the `citycare_db` hospital database with department, doctor, patient and appointment tables. |
+
+
 # Day 01 – MySQL Basics and Constraints
 
 ## Objective
