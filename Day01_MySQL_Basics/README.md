@@ -319,3 +319,145 @@ Understood how to convert a real-world hospital scenario into a relational datab
 #### 2. Department Table
 
 ![Department Table](./screenshots/S2_department_table.png)
+
+
+---
+
+## Session 1 - TRUNCATE and DROP TABLE
+
+**Date:** 11-12-2026
+
+### Objective
+
+To understand TRUNCATE TABLE and DROP TABLE operations
+and the importance of foreign key constraints in
+maintaining database integrity.
+
+### Practical Exercises
+
+| File | Purpose |
+|---|---|
+| [06_truncate_table_11-12-2026.sql](./06_truncate_table_11-12-2026.sql) | Remove all records and test foreign key restrictions |
+| [07_drop_table_11-12-2026.sql](./07_drop_table_11-12-2026.sql) | Remove tables using DROP TABLE and IF EXISTS |
+
+### Part C - TRUNCATE TABLE
+
+#### Q13. Truncate a Table
+
+- Created a copy of the department table.
+- Inserted three additional records.
+- Removed all records using TRUNCATE TABLE.
+- Verified the number of records using COUNT(*).
+
+**Expected Result:** 0 records.
+
+#### Q14. Differences Between TRUNCATE and DELETE
+
+| TRUNCATE TABLE | DELETE FROM |
+|---|---|
+| Generally faster | Generally slower |
+| Does not support WHERE | Supports WHERE |
+| Resets AUTO_INCREMENT | Normally does not reset AUTO_INCREMENT |
+| Cannot be rolled back in MySQL | Can be rolled back before committing an InnoDB transaction |
+| DDL command | DML command |
+
+#### Q15. TRUNCATE with Foreign Key
+
+**Expected Error Code:** 1701
+
+**Expected Error Message:** Cannot truncate a table
+referenced in a foreign key constraint.
+
+**Reason:**
+
+The department table is referenced by the student
+table through a foreign key. MySQL prevents
+truncation to maintain referential integrity.
+
+**Safe Workaround:**
+
+- Back up the database.
+- Handle dependent student records before using DELETE.
+- If TRUNCATE is necessary, remove the foreign key
+  constraint and recreate it after ensuring that
+  all remaining references are valid.
+
+Deleting student records alone does not permit
+TRUNCATE while the foreign key constraint exists.
+
+### Part D - DROP TABLE
+
+#### Q16. Drop a Table
+
+- Created a test table named temp_test.
+- Inserted one record into the table.
+- Removed the table using DROP TABLE.
+- Verified table removal using SHOW TABLES.
+
+**Expected Result:** The temp_test table no longer
+appears in the list of tables.
+
+#### Q17. DROP TABLE IF EXISTS
+
+The IF EXISTS clause prevents an error when
+attempting to drop a table that does not exist.
+
+It is useful in lab scripts that may be executed
+multiple times.
+
+#### Q18. DROP TABLE with Foreign Key
+
+The department table cannot be dropped because
+the student table references it through a
+foreign key constraint.
+
+Dropping the parent table would break
+referential integrity.
+
+**Steps required before dropping:**
+
+1. Back up the required data.
+2. Handle dependent records in the student table.
+3. Remove or redesign the foreign key constraint.
+4. Drop the department table only when safe.
+
+Deleting student records alone is not sufficient
+while the foreign key constraint exists.
+
+This question is theoretical. The original
+department table is not dropped.
+
+### Errors Encountered and Corrected
+
+**Error:** MySQL Error 1050 - Table 'temp_test'
+already exists.
+
+**Reason:** The table was created during a
+previous execution.
+
+**Correction:** Used CREATE TABLE IF NOT EXISTS
+and checked existing records before inserting
+new data.
+
+### Concepts Learned
+
+- TRUNCATE TABLE
+- DROP TABLE
+- DROP TABLE IF EXISTS
+- CREATE TABLE AS SELECT
+- CREATE TABLE IF NOT EXISTS
+- Difference between TRUNCATE and DELETE
+- Foreign key restrictions
+- Referential integrity
+- Error handling
+
+### Learning Outcome
+
+Learned how to remove records and table structures
+using TRUNCATE and DROP operations while maintaining
+database integrity through foreign key constraints.
+
+### Execution Evidence
+
+Screenshots will be added later.
+
